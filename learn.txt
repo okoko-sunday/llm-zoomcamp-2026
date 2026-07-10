@@ -23,3 +23,45 @@ client = OpenAI(
     api_key=os.getenv("OPENROUTER_API_KEY"),
     base_url="https://openrouter.ai/api/v1",
 )
+
+
+
+DPI-681 class 1
+
+This one tells where to start from:
+
+yt-dlp \
+  --playlist-start 3 \
+  -P ~/Videos/Generative_Ai_and_LLMs \
+  -o "%(playlist_index)s - %(title)s.%(ext)s" \
+  -f "bv*+ba/b" \
+  "https://youtube.com/playlist?list=PLlrxD0HtieHj2nfK54c62lcs3-YSTx3Je&si=sR5Hps1ZG4YKc43i"
+
+
+
+  yt-dlp \
+  -P ~/Videos/Python \
+  -o "%(playlist_index)s - %(title)s.%(ext)s" \
+  -f "bv*+ba/b" \
+  "PLAYLIST_URL"
+
+
+
+  yt-dlp \
+  -P ~/Videos/Generative_Ai_and_LLMs \
+  -o "%(playlist_index)s - %(title)s.%(ext)s" \
+  -f "bv*+ba/b" \
+  --write-subs \
+  --write-auto-subs \
+  --sub-langs en \
+  --embed-subs \
+  "https://youtube.com/playlist?list=PLlrxD0HtieHj2nfK54c62lcs3-YSTx3Je&si=sR5Hps1ZG4YKc43i"
+
+
+
+
+yt-dlp \
+-P ~/Videos/Python_Beginner \
+-o "%(playlist_index)s - %(title)s.%(ext)s" \
+-f "bv*+ba/b" \
+"https://youtube.com/playlist?list=PLlrxD0HtieHiXd-nEby-TMCoUNwhbLUnj&si=LdDqDXskLi-nm4cz"
